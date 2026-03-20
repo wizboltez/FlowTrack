@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+<!-- WORKSPACE VIEW -->
+<div id="workspaceView">
+  <h2>Workspaces</h2>
+
+  <div class="top-bar">
+    <input id="projectName" placeholder="Create workspace..." />
+    <button id="addWorkspaceBtn">+ Add</button>
+  </div>
+
+  <div id="projects"></div>
+</div>
+
+<!-- TASK VIEW -->
+<div id="taskView" style="display:none;">
+  <button id="backBtn">← Back</button>
+
+  <h3 id="currentProject"></h3>
+
+  <div class="task-input">
+    <label>Task</label>
+    <input id="title" placeholder="Finish UI..." />
+
+    <label>Deadline</label>
+    <input id="deadline" type="date" />
+
+    <label>Note</label>
+    <input id="note" placeholder="Optional note..." />
+
+    <button id="addBtn">Add Task</button>
+  </div>
+  
+  <div id="taskList"></div>
+  <div class="progress-container" id="progressContainer">
+    <div class="progress-bar-bg">
+      <div class="progress-bar-fill" id="progressBarFill"></div>
+    </div>
+    <div class="progress-stats">
+      <span id="progressText">0/0 tasks</span>
+      <span id="progressPercent">0%</span>
+    </div>
+  </div>
+  
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
